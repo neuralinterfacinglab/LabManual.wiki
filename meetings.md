@@ -8,7 +8,7 @@ In these weekly meetings, we each present one slide, about our medium term goals
 Additionally, one lab member goes into a bit more detail about current research.
 
 ## Journal club
-On the first Friday of each month, we have a journal club with the entire Clinical Neuromodulation group. Invitations and the paper are shared via e-mail. 
+Every Monday, we discuss a new exciting paper. Check the Slack channel for details.
 
 ## Tuesday lectures
 The Division Three (Translational Neuroscience) lectures are at 4pm each Tuesday. Usually, one PhD student, post-doc or PI talks about their research. Attendance is compulsory for PhD students. Invitations are sent around via e-mail.
