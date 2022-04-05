@@ -1,4 +1,4 @@
-# Labmanual of the Neurotech group @Maastricht University
+# Labmanual of the Neural Interfacing Lab @Maastricht University
 
 ### General information
 
