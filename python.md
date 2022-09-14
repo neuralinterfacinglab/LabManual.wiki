@@ -18,7 +18,7 @@ https://elifesciences.org/labs/f779833b/python-for-the-practicing-neuroscientist
 Visualizing your results and data is absolutely crucial for scientific progress. 
 * [Matplotlib](https://matplotlib.org/) can create beautiful figures in python. Here is the [gallery](https://matplotlib.org/matplotblog/posts/python-graph-gallery.com/).
 * [Fundamentals of data visualization](https://clauswilke.com/dataviz/index.html) is a very good read.
-* [Python Graph Gallery](https://www.python-graph-gallery.com/) gives create inspiration for data viz.
+* [Python Graph Gallery](https://www.python-graph-gallery.com/) gives great inspiration for data viz.
 * [Color schemes](https://blog.datawrapper.de/which-color-scale-to-use-in-data-vis/) make a huge difference.
 
 ### Python Style guide
