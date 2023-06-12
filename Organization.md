@@ -4,7 +4,7 @@ A list of useful locations for a variety of administrative goals:
 * [VPN](http://fhmloisrv1501.unimaas.nl/ls/handleidingen/VistaVPN.pdf) - Connect with MU VPN to access library/journals/IMAR/etc.
 * [UM SAP](https://sf1p.myum.unimaas.nl/sap/bc/flp/#Shell-home) - Plan and register your holidays (MU-VPN required), see your salaray statements, ...
 * [CAO Selection Model](https://www.maastrichtuniversity.nl/support/um-employees/you-and-your-work/legislation/selection-model) - The 'CAO' is the government guideline for your employee's contract. You can use your holiday hours for some nice things such as a bike (once in 3 years), sports-subscriptions, and more. Check the site, or ask your colleagues for more info!
-* [MyUM](https://myum.unimaas.nl/) - Personal information, salary statements and reimbursements.
+* [MyUM](https://myum.unimaas.nl/) - Reimbursements
 * [PhDTrack](https://mhens.track.maastrichtuniversity.nl/Public/login) - As PhD student, you're required to write a project proposal and track progress over time, you can do so here.
 * [Intranet](https://intranet.maastrichtuniversity.nl/en) - Looking for more information? Try intranet.
 * [ICT services](FHML-ICT-Support@maastrichtuniversity.nl) - If you have IT related questions, ranging from needing equipment/software to something not working correctly, e-mail our ICT service. They are really helpful :). This e-mail is the general IT department of FHML. For a list of all different IT services, see [here](https://kb.icts.maastrichtuniversity.nl/display/ISM/IT+Support)
