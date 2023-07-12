@@ -24,7 +24,7 @@ https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1007007
 http://www.dansimons.com/resources/Simons_on_writing_1.5.pdf
 
 * Scientific Colormaps
-https://www.fabiocrameri.ch/colourmaps/\
+https://www.fabiocrameri.ch/colourmaps/  
 These colors are great for your scientific projects, because:
     * Perceptually uniform
     * Perceptually ordered
