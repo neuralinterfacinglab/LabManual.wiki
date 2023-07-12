@@ -31,11 +31,11 @@ from some_second_file import your_own_function
 '''
 Constants are used for variables that do NOT change.
 Constants are always uppercase
-By setting constants, these values, often used throughout the code,
-can clearly be named, as LINE_NOISE_FS is much easier to understand
-than a seemingly random number like 50
-It's also a much better solution than using 'global some_var', which
-is very error prone
+Contants should be defined before your function definitions, and can be 
+used within functions.
+Contants can greatly increase the readability of your code. For example,
+the contacts LINE_NOISE_FS is immediatly clear, while the number 50 needs
+some extra thought.
 ''' 
 
 LINE_NOISE_FS = 50
@@ -44,7 +44,7 @@ FIGURE_SIZE = (16, 8)
 ## CLASSES
 
 class your_class(inherited_parent_class):
-	# One line between methods (remember that a function within a class is a method)
+	# One line between methods (remember that a function within a class is called a method)
 	def __init__(self):
 		pass
 
@@ -52,7 +52,6 @@ class your_class(inherited_parent_class):
 		pass
 					# two lines
 					# between and after classes
-
 class your_second_class(inherited_parent_class):
 
 	class_constant = 1 # Class constants go here
@@ -78,10 +77,13 @@ def your_next_function(var_1,
 if __name__ == '__main__':
 	'''using __name__ == '__main__' is good practice,
 	   but might be unnecessary for the code we 
-	   write. Its used so the code withing the
-	   if function isn't run when you import this
-	   file in another script. It will run when
-	   you run this script'''
+	   write. 
+	   When you import a function, the whole script is run.
+	   Without __name__=='__main__', the function calls at 
+	   the bottom will also be run. This is usually not
+	   what you want. Wrapping those function calls
+	   in __name__=='__main__' will prevent that from 
+	   happening.'''
 	your_function()
 	your_next_function()
 
