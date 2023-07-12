@@ -9,6 +9,7 @@ We usually communicate through [Slack](https://neurosurgerymu.slack.com). If you
 * [Colleagues](Colleagues)- Find out who you are working with.
 * [Organization & Administration](Organization) - Stuff to take care of and useful links.
 * [Forms and documents](forms)
+* [Tools and Tech](tools)
 
 ### Data and Experiments
 
