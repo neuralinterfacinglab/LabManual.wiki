@@ -3,7 +3,7 @@ We conduct intracranial EEG experiments with patients that are implanted with th
 
 [This article](https://link.springer.com/article/10.1007/s00701-017-3242-9) by Pieter and others describes the procedure.
 
-Read this [great study](https://www.nature.com/articles/s41593-018-0108-2?WT.feed_name=subjects_electroencephalography-eeg) about intracranial EEG in general.
+Read this [great study](https://www.nature.com/articles/s41593-018-0108-2?WT.feed_name=subjects_electroencephalography-eeg) about intracranial EEG in general. This [article (almost a book)](https://pubmed.ncbi.nlm.nih.gov/35792291/) is a fantastic primer on intracranial EEG. 
 
 In [this article](https://www.frontiersin.org/articles/10.3389/fnins.2020.00123/full) we describe why we believe sEEG is awesome for BCI.
 
