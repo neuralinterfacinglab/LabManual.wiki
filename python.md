@@ -19,7 +19,17 @@ Visualizing your results and data is absolutely crucial for scientific progress.
 * [Matplotlib](https://matplotlib.org/) can create beautiful figures in python. Here is the [gallery](https://matplotlib.org/matplotblog/posts/python-graph-gallery.com/).
 * [Fundamentals of data visualization](https://clauswilke.com/dataviz/index.html) is a very good read.
 * [Python Graph Gallery](https://www.python-graph-gallery.com/) gives great inspiration for data viz.
-* [Color schemes](https://blog.datawrapper.de/which-color-scale-to-use-in-data-vis/) make a huge difference.
+* [Color schemes](https://blog.datawrapper.de/which-color-scale-to-use-in-data-vis/) are important!  
+For example, check these out: [Scientific color maps](https://www.fabiocrameri.ch/colourmaps/)  
+These colors are great for your scientific projects, because:
+    * Perceptually uniform
+    * Perceptually ordered
+    * Colour-blind friendly
+    * Readable as B&W print
+    * Highly compatible
+    * Versioned & citable
+
+Check the Userguide (section Python) for installation and usage.
 
 ### Python Style guide
 Python comes with a style guide called PEP or "Python Enhancement Proposal" to write clear and "pythonic" code. It's really important to adhere to these standard as much as possible.
