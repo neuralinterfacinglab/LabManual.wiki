@@ -1,14 +1,13 @@
 # Meetings
 
 ## Group meetings
-Our regular group meetings are on Thursdays 11am. Currently via Zoom. You can find all login info in the slack channels.
-
-In these weekly meetings, we each present one slide, about our medium term goals and current progress. Ideally, your slide can spark some discussion. Maybe some analysis you're currently running? A new plot, ...
-
-Additionally, one lab member goes into a bit more detail about current research.
+This is our main and regular group meeting, usually at Friday 11:30. During these weekly meetings, we each present one slide on our progress and goals. Ideally, your slide sparks some discussion. We encourage you to use any kind of visuals. Are you running some analysis? Did you make a new plot? Or did something not work? We're you delayed? Anything on your mind may be added to your slide. If you have something bigger, there is time available at the end of the meeting for more comprehensive presentation.
 
 ## Journal club
-Every Monday, we discuss a new exciting paper. Check the Slack channel for details.
+We used to have journal club, but due to limited availability and time we currently hold no journal club
 
-## Tuesday lectures
-The Division Three (Translational Neuroscience) lectures are at 4pm each Tuesday. Usually, one PhD student, post-doc or PI talks about their research. Attendance is compulsory for PhD students. Invitations are sent around via e-mail.
+## Division III Colloquia
+Every tuesday division III holds a lecture where a PhD students, post-docs or PI present their research. Attendance is compulsory for PhD students. The information is send around by Rachelle via the division III mailing list. 
+
+## MHeNS translational lecture
+Every month, MHeNs holds lecture with drinks afterward. These lectures are often given by invited researcher frmo ourside of Maastricht. Attendance is expected, and definitely worth your time. Invitations are send around by MHeNs and you usually need to register.

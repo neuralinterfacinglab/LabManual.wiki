@@ -1,12 +1,16 @@
 # Labmanual of the Neural Interfacing Lab @Maastricht University
 
-### General information
+## Important links
 
-We usually communicate through [Slack](https://neurosurgerymu.slack.com). If you haven't been invited yet, complain!\
-Check out [our website](https://neuralinterfacinglab.github.io/) too!
+- Our main communication goes through [Slack](https://neurosurgerymu.slack.com). If you haven't been invited yet, complain!
+- [Our website](https://neuralinterfacinglab.github.io/)
+- [Getting started](https://github.com/c-herff/LabManual/wiki/Getting-started) - **Click here if you're new**!
 
 
-* [Getting started](https://github.com/c-herff/LabManual/wiki/Getting-started) - **click here if you're new**!
+## Lab Matters
+
+
+
 * [Meetings](meetings) - Regular meetings can be found here.
 * [Organization & Administration](Organization) - Stuff to take care of and useful links.
 * [Forms and documents](forms)
