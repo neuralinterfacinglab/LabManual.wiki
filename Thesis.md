@@ -22,7 +22,7 @@ Creating the formatting and layout of your thesis can be time consuming, so it i
 
 You can write your thesis in Word or in Latex.
 
-For latex, there is a [general Maastricht University layout available](https://www.overleaf.com/latex/templates/maastricht-thesis-template-mtt-v2/sxsnqtrcjjpj) on Overleaf. I have used this template to write my thesis, see the final adapted version here (coming soon).
+For latex, there is a [general Maastricht University template available](https://www.overleaf.com/latex/templates/maastricht-thesis-template-mtt-v2/sxsnqtrcjjpj) on Overleaf. I have used this template to write my thesis, see the my [adapted version here](https://github.com/neuralinterfacinglab/PhD_thesis_latex_template).
 
 ---
 ### 2. Write the Thesis
