@@ -2,7 +2,9 @@
 
 ### General information
 
-We usually communicate through [Slack](https://neurosurgerymu.slack.com). If you haven't been invited yet, complain!
+We usually communicate through [Slack](https://neurosurgerymu.slack.com). If you haven't been invited yet, complain!\
+Check out [our website](https://neuralinterfacinglab.github.io/) too!
+
 
 * [Getting started](https://github.com/c-herff/LabManual/wiki/Getting-started) - **click here if you're new**!
 * [Meetings](meetings) - Regular meetings can be found here.
@@ -26,6 +28,7 @@ We usually communicate through [Slack](https://neurosurgerymu.slack.com). If you
 * [Collaborators](collabs)
 * [Exchanges and going abroad](abroad)
 * [Authorship and Open Science](openScience)
+* [PhD Thesis](Thesis)
 
 ### Rules and regulations
 
