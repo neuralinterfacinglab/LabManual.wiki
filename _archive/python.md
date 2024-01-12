@@ -6,8 +6,8 @@ This includes jupyter notebooks and a full python distribution.
 There is a lot of good python IDEs. Christian and Maarten use Visual Studio Code ( https://code.visualstudio.com/ ).
 
 Collection of python tutorials:
-* https://www.codecademy.com/learn/learn-python-3
-* https://www.coursera.org/specializations/python#howItWorks
+* [Codecademy](https://www.codecademy.com/learn/learn-python-3)
+* [Coursera](https://www.coursera.org/specializations/python#howItWorks)
 * [Python Data Science Handbook](https://jakevdp.github.io/PythonDataScienceHandbook/), by Jake vd Plas, organised in Jupiter notebooks.
 *  Case Studies in Neural Data Analysis
 https://elifesciences.org/labs/f779833b/python-for-the-practicing-neuroscientist-an-online-educational-resource

@@ -1,5 +1,15 @@
 # Project Management
 
+Working as a academic also means that you need strong project management skills. Everone works differently, so there is no one-size-fits-all solution. We do share some general tips here, and also asked each colleague to share how they keep their projects organized. Pick out the things that work for you, and be invited to share how you manage your system when it works!
+
+
+## Our strategies
+* [Maarten](working_at_nil/project_management/maarten.md) &rarr; PARA + Weekly review
+
+
+We also made a [list of tools](/software_and_services/tools.md) that support project organization.
+
+## General tips
 Something everybody has to deal with is project organisation and management. Below we share some tips on folder structures to make sure you do not end up with a folder monster after a year. Important to note that everyone works differently, so pick out the things that work for you. We are also looking forward to new ways of working, so feel free to share your ways on Slack!
 
 ### Folder structure

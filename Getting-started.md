@@ -3,7 +3,7 @@ Welcome, we're really happy to have you!
 # First things first
 We tried our best getting the essentials in this getting started page, but even the best guides will leave more questions. If you are unsure, ask your collegues! We have gone through the same stuff and are always happy to help!
 
-Many divisions, schools, faculties and departments will be mentioned throughout this wiki. You may familiarize and reference [our organizational page](organizational_structure) to get the basics down.
+Many divisions, schools, faculties and departments will be mentioned throughout this wiki. You may familiarize and reference [our organizational page](/working_at_nil/organizational_structure.md) to get the basics down.
 
 
 # Matters to arrange:

@@ -1,5 +1,5 @@
 
-## Clarifying PhD project Conditions
+# Clarifying PhD project Conditions
 The formal employment conditions (contract, CAO, Training and Supervision Plan and
 other) concerning PhD projects usually provide insufficient clarity about the framework of
 the research, supervision, planning, and other agreements. Below you will find useful
@@ -8,7 +8,8 @@ will be able to shed light on your PhD project conditions. Ideally, answering th
 and formulating a conclusive agreement is done at the very start of the project. The
 questions below should be answered in cooperation with you supervisors (daily
 supervisors, promotor and co-promotors), and personnel officers.
-### Clarifying formal conditions
+
+# Clarifying formal conditions
 1. Who is my promotor?
 2. Who is my co-promotor?
 3. Who is/are my daily supervisor(s)?

@@ -1,0 +1,17 @@
+
+* [Successfactors](https://performancemanager.successfactors.eu/)
+* [UMployee](https://umployee.maastrichtuniversity.nl/startpagina)
+* [MyUM](https://myum.unimaas.nl/irj/portal)
+* [Neural Interfacing Lab](https://neuralinterfacinglab.github.io/)
+* [NIL Github](https://github.com/neuralinterfacinglab)
+* [DSRI](https://console-openshift-console.apps.dsri2.unimaas.nl/k8s/cluster/projects)
+* [DSRI docs](https://dsri.maastrichtuniversity.nl/)
+* [ICT self service](https://servicedesk.icts.maastrichtuniversity.nl/tas/public/ssp/)
+* [CAO](https://www.universiteitenvannederland.nl/cao-universiteiten)
+* [CAO Keuzemodel](https://umployee.maastrichtuniversity.nl/praktische-informatie/cao-keuzemodel-arbeidsvoorwaarden)
+* [Ask HR](https://servicedesk.icts.maastrichtuniversity.nl/tas/public/ssp/content/detail/service?unid=da4de89bbb964ed7bedb34b7d2c620cc&from=5073a29b-33d3-4e0f-876d-be95bb3cfc1f)
+* [The library](https://library.maastrichtuniversity.nl/)
+* [General PhD trainings](https://library.maastrichtuniversity.nl/research/research-essentials/um-general-phd-trainings/)
+* [Time table](https://timetable.maastrichtuniversity.nl/schedule)
+* [BROS](http://bros.maastrichtuniversity.nl/) &rarr; Registering Teaching hours
+* [SurfFileSender](https://surffilesender.nl/)
