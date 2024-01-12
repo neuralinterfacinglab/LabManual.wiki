@@ -1,6 +1,6 @@
 # How to edit:
 
-- [Clone this repo](https://github.com/neuralinterfacinglab/LabManual)
+- `git clone https://github.com/neuralinterfacinglab/LabManual.wiki.git`
 - edit, commit and push!
 
 Github.wiki does not support a folder structure. If you were to sort everything in folders, each file is still treated as if they are in a single folder. 
