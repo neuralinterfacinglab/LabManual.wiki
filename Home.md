@@ -9,7 +9,7 @@
 * [Our github](https://github.com/neuralinterfacinglab)
 
 ## Working at the Neural Interfacinglab
-* [Sources of information](/working_at_nil/information.md)
+* [Sources of information](/working_at_nil/information)
 * [Contract matters](working_at_nil/contract_matters.md)
 * [Meetings](working_at_nil/meetings.md)
 * [Organizational structure](working_at_nil/organizational_structure.md)
