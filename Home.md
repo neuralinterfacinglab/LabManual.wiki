@@ -10,44 +10,44 @@
 
 ## Working at the Neural Interfacinglab
 * [Sources of information](./information)
-* [Contract matters](working_at_nil/contract_matters.md)
-* [Meetings](working_at_nil/meetings.md)
-* [Organizational structure](working_at_nil/organizational_structure.md)
-* [Project Management](/working_at_nil/project_management)
-* [Help and support](/working_at_nil/help_and_support.md)
+* [Contract matters](./contract_matters)
+* [Meetings](./meetings)
+* [Organizational structure](./organizational_structure)
+* [Project Management](./project_management)
+* [Help and support](./help_and_support)
 
 ## PhD Matters
-* [Your PhD](/phd_matters/your_phd.md)
-* [Clarifying your phd](/phd_matters/clarifying_phd.md)
-* [Teaching and Courses](phd_matters/phd_courses.md)
-* [Exchanges and going abroad](phd_matters/exchanges_and_going_abroad)
-* [PhD Thesis](phd_matters/thesis)
+* [Your PhD](./your_phd)
+* [Clarifying your phd](./clarifying_phd)
+* [Teaching and Courses](./phd_courses)
+* [Exchanges and going abroad](./exchanges_and_going_abroad)
+* [PhD Thesis](./thesis)
 
 ## Software & Services
 
-* [Tools](/software_and_services/tools.md) -> A list of all tools and software we like to use. 
+* [Tools](./tools) -> A list of all tools and software we like to use. 
 * [VPN](https://servicedesk.icts.maastrichtuniversity.nl/tas/public/ssp/content/detail/service?unid=469fd30cdc714b959e14c778071e2b2a)
-* [Writing Code](/software_and_services/code.md)
+* [Writing Code](./code)
 
 ## Data and Experiments
 
-<!-- * [Recording data at Kempenhaeghe](/data_and_experiments/recording_at_kempenhaeghe.md) &rarr; Coming soon -->
-* [Data visualization](/data_and_experiments/visualiation.md)
-* [sEEG Recordings](/data_and_experiments/seeg.md) - Everything about using sEEG electrodes
-* [Re-referencing](/data_and_experiments/rereferencing.md)
-* [Data Management and Security](/data_and_experiments/security) - Guidelines for basic data backup and security
+<!-- * [Recording data at Kempenhaeghe](/data_and_experiments/recording_at_kempenhaeghe) &rarr; Coming soon -->
+* [Data visualization](./visualiation)
+* [sEEG Recordings](./seeg) - Everything about using sEEG electrodes
+* [Re-referencing](./rereferencing)
+* [Data Management and Security](./security) - Guidelines for basic data backup and security
 
 ### Academic
 
-* [Writing](/academic/writing) - Writing is hard, here are some tips that might help
-* [Literature](/academic/literature.md) - Literature is huge, here are some useful tools
-* [Academic life](/academic/academic_life.md) - A reading list
-* [Conferences](/academic/conferences.md) - and summer schools we like to attend
-* [Collaborators](/academic/collaborations.md)
-* [Authorship and Open Science](/academic/open_science.md)
+* [Writing](./writing) - Writing is hard, here are some tips that might help
+* [Literature](./literature) - Literature is huge, here are some useful tools
+* [Academic life](./academic_life) - A reading list
+* [Conferences](./conferences) - and summer schools we like to attend
+* [Collaborators](./collaborations)
+* [Authorship and Open Science](./open_science)
 
 
 ### Rules and regulations
 
-* [Code of conduct](/rules_and_regulations/code_of_conduct.md)
-* [Editing the wiki](/rules_and_regulations/update_this_wiki.md)
+* [Code of conduct](./code_of_conduct)
+* [Editing the wiki](./update_this_wiki)

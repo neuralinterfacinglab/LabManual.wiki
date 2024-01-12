@@ -4,7 +4,7 @@ Working as a academic also means that you need strong project management skills.
 
 
 ## Our strategies
-* [Maarten](working_at_nil/project_management/maarten.md) &rarr; PARA + Weekly review
+* [Maarten](./maarten.md) &rarr; PARA + Weekly review
 
 
 We also made a [list of tools](/software_and_services/tools.md) that support project organization.

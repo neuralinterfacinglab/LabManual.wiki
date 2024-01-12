@@ -3,7 +3,7 @@ Welcome, we're really happy to have you!
 # First things first
 We tried our best getting the essentials in this getting started page, but even the best guides will leave more questions. If you are unsure, ask your collegues! We have gone through the same stuff and are always happy to help!
 
-Many divisions, schools, faculties and departments will be mentioned throughout this wiki. You may familiarize and reference [our organizational page](/working_at_nil/organizational_structure.md) to get the basics down.
+Many divisions, schools, faculties and departments will be mentioned throughout this wiki. You may familiarize and reference [our organizational page](./organizational_structure.md) to get the basics down.
 
 
 # Matters to arrange:
@@ -45,11 +45,11 @@ The weekly is our main and regular group meeting, usually at Friday 11:30. Durin
 This is a one-on-one meeting with your supervisor. It is strongly recommended to have set-up a regular meeting.
 
 ### Other meetings
-For other relevant meetings, [click here](meetings.md)
+For other relevant meetings, [click here](./meetings)
 
 ### Visibility
 Visibility is important, so make sure people can find you! Fill in your profile on Umployee and the MHeNs website. You may also consider social media accounts to increase visibility.
 
 # Finally
-Once you've been with us for a couple of months, try to fill out this [questionnaire](clarifyingPHD) and discuss it with your supervisor.
+Once you've been with us for a couple of months, try to fill out this [questionnaire](./clarifying_phd) and discuss it with your supervisor.
 
