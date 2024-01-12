@@ -15,7 +15,6 @@ Make sure to carefully read the latest [Doctoral Regulations](https://www.maastr
 
 ---
 
-
 ### 1. Create the format and layout
 
 Creating the formatting and layout of your thesis can be time consuming, so it is good to start early. Already writing down all the chapters you need to write provides structure and a todo as well. 
@@ -67,7 +66,7 @@ Some tips and tools if you do it yourself:
 - Make your visuals as .svg using Inkscape.
 - Take inspiration from bookcovers that you like. Have a look in your bookcase. 
 - Make sure you have the correct dimensions before creating the visuals. The usual thesis format is B5.
-- See [coming soon]() for a template of the bookcover.
+- Open `cover.svg` from [this thesis template](https://github.com/neuralinterfacinglab/PhD_thesis_latex_template) in inkscape for an editable template for your bookcover.
 - If you have two page visuals, for example on new chapters, double check if these line-up. I used 'two-page' view in Adobe Acrobat reader for this.
 
 ---

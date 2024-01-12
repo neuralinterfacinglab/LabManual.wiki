@@ -1,4 +1,4 @@
-# Labmanual of the Neural Interfacing Lab @ Maastricht University
+# Labmanual of the Neural Interfacing Lab
 
 [Getting started](./Getting-started) - **Click here if you're new**!
 
@@ -30,14 +30,13 @@
 * [Writing Code](./code)
 
 ## Data and Experiments
-
 <!-- * [Recording data at Kempenhaeghe](/data_and_experiments/recording_at_kempenhaeghe) &rarr; Coming soon -->
 * [Data visualization](./visualiation)
 * [sEEG Recordings](./seeg) - Everything about using sEEG electrodes
 * [Re-referencing](./rereferencing)
 * [Data Management and Security](./security) - Guidelines for basic data backup and security
 
-### Academic
+## Academic
 
 * [Writing](./writing) - Writing is hard, here are some tips that might help
 * [Literature](./literature) - Literature is huge, here are some useful tools
@@ -47,7 +46,7 @@
 * [Authorship and Open Science](./open_science)
 
 
-### Rules and regulations
+## Rules and regulations
 
 * [Code of conduct](./code_of_conduct)
 * [Editing the wiki](./update_this_wiki)
