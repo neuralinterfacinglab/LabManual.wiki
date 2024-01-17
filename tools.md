@@ -5,7 +5,7 @@
 - [Notion](https://www.notion.so/)
 - [Todoist](https://todoist.com/)
 - [Git](https://git-scm.com/)
-- [MarkWhen](https://markwhen.com/example)
+- [MarkWhen](https://markwhen.com/)
 
 # Programming
 - [VScode](https://code.visualstudio.com/)

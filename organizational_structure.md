@@ -24,7 +24,7 @@ FHML consists of 6 different [research schools](https://www.maastrichtuniversity
 You are in the [School for Mental Health and Neuroscience](https://mhens.mumc.maastrichtuniversity.nl/mhens-school-mental-health-and-neuroscience-1) (MHeNs). 
 The research in MHeNs usually fits on this matrix:
 
-![Research matrix at mhens](images/mhens_research_matrix.png)
+![Research matrix at mhens](mhens_research_matrix.png)
 
 MHeNs then consists of three different divisions, each with a different focus
 * Division 1 - Cognitive Neuropsychiatry & Clinical neuroscience
