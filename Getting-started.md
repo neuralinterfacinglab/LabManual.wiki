@@ -8,7 +8,7 @@ Many divisions, schools, faculties and departments will be mentioned throughout 
 
 # Matters to arrange:
 Contact Rachelle Capponi (e-mail: secr-neuroscience at maastrichtuniversity.nl), the secretary of Division III, for:
-* Employee card
+* Employee card (get and fill in application form)
 * Desk
 * Office key
 * Mailing lists
@@ -20,6 +20,12 @@ Discuss with your supervisors and ICT for:
 * Mouse
 * Laptop bag
 * Keyboard
+* LAN connection (needs to be enabled by ICT)
+
+Other To-Dos
+* UM-Account: You should recieve an email to your private email-adress before your first work day. Retrieve your P-number (Employee number) and follow the instructions to reset your UM-account password. This password is relevant for signing into your work laptop, email adress, WIFI and other UM portals.
+* Get access to rooms and labs using the keyspind: Contact Sandra Claessen
+* Think about and discuss with your supervisor which courses you might need: [PBL](https://docprof.mumc.maastrichtuniversity.nl/) (teaching course), [EBROK](https://nfu-ebrok.nl/) (ethics course, mandatory when doing clinical-related and/or WMO research), [Language courses](https://www.maastrichtuniversity.nl/about-um/other-offices/language-centre)
 
 # Software and services
 * [Slack](https://neurosurgerymu.slack.com) &rarr; This is our main and preferred way to communicate. Make sure you have access to slack as soon as possible.
