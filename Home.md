@@ -1,6 +1,6 @@
 # Labmanual of the Neural Interfacing Lab
 
-[Getting started](./Getting-started) - **Click here if you're new**!
+[Getting started](./Getting-started) - **Click here if you're new**! 
 
 ## Important links
 
