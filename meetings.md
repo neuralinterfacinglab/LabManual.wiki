@@ -11,3 +11,6 @@ Every tuesday division III holds a lecture where a PhD students, post-docs or PI
 
 ## MHeNS translational lecture
 Every month, MHeNs holds lecture with drinks afterward. These lectures are often given by invited researcher frmo ourside of Maastricht. Attendance is expected, and definitely worth your time. Invitations are send around by MHeNs and you usually need to register.
+
+## PhD Meetings
+Every month, there is a meeting where one or more PhD students present their work and there is a discussion among PhD and Master students. Contact Kim Rijkers for being added to the mailing list. 
