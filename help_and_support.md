@@ -4,10 +4,12 @@ First of all, you may approach your daily supervisor in case you are not feeling
 
 In case you are unhappy with your supervisor, you may opt to talk to him/her about this, although this may be difficult. Remember that supervisors are also just people, and no person is perfect. They make mistakes and won't be able to improve unless we give them feedback as well. Of course, this may not be an option for you if it is of bigger concern. Please see the following section on whom to contact with confidentiality.
 
+
 ### If you have a complaint, see misconduct or (socially) unwanted behavior that needs to remain confidential, you can contact the following teams:
 * The [Concerns & Complaints Point (CCP)](https://www.maastrichtuniversity.nl/concerns-complaints-point) for employees (including PhD students)
 * The [Complaints Service Point (CSP)](https://www.maastrichtuniversity.nl/support/during-your-studies/complaints-service-point/filing-complaint) or the [Social Safety Team (SST)](https://www.maastrichtuniversity.nl/social-safety-team-students) for students (bachelor and master students)
 * Alternatively, PhD students may contact the PhD Coordinator () or the HR Advisor (Elisabeth Demmers, e.demmers@maastrichtuniversity.nl)
+
 
 ### If you are struggling mentally:
 * We all struggle with life at times, and studying or doing a PhD can be very stressful, together with other stuff it may just feel like 'too much' right now. Know that you are not alone. 
@@ -18,9 +20,11 @@ In case you are unhappy with your supervisor, you may opt to talk to him/her abo
 * Please contact your own general practitioner in case you need more support
 * If you need time off, please consult with your supervisor and/or your study coordinator (student) or HR (employee)
 
+
 ### If you are struggling physically:
 * Contact your general practitioner
 * Outside of office hours, you may contact the [MUMC GP](https://hapmaastricht.nl/en/call-first)
+
 
 ### If your are struggling academically:
 
