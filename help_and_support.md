@@ -32,3 +32,5 @@ In case you are unhappy with your supervisor, you may opt to talk to him/her abo
 
 ### If you are struggling with administration:
 * HR!
+
+Here's an overview page for support for students: https://www.maastrichtuniversity.nl/when-you-encounter-problems-we-offer-supportadvice 
