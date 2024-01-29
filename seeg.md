@@ -23,7 +23,7 @@ To synchronize recordings between neural data and experiment design, we use [Lab
 ### Data analysis
 To get started on the data processing and analyis see: [Getting Started scripts](https://github.com/c-herff/GettingStarted).
 
-We have explored re-refercing a lot, read it Maxime's findings here: [re-referencing](/data_and_experiments/rereferencing.md)
+We have explored re-referencing a lot, read Maxime's findings here: [re-referencing](/data_and_experiments/rereferencing.md)
 
 ### Anatomical labeling
 To visualize electrodes, we co-register pre-surgical MR (T1-weighted) and post-surgical CT images. This is done using [img_pipe](https://https://github.com/ChangLabUcsf/img_pipe).
