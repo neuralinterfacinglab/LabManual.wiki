@@ -8,7 +8,7 @@
 * [Our website](https://neuralinterfacinglab.github.io/)
 * [Our github](https://github.com/neuralinterfacinglab)
 
-## Working at the Neural Interfacinglab
+## Working at the Neural Interfacing Lab
 * [Sources of information](./information)
 * [Contract matters](./contract_matters)
 * [Meetings](./meetings)
