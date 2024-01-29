@@ -4,11 +4,11 @@ First of all, you may approach your daily supervisor in case you are not feeling
 
 In case you are unhappy with your supervisor, you may opt to talk to him/her about this, although this may be difficult. Remember that supervisors are also just people, and no person is perfect. They make mistakes and won't be able to improve unless we give them feedback as well. Of course, this may not be an option for you if it is of bigger concern. Please see the following section on whom to contact with confidentiality.
 
-# If you have a complaint, see misconduct or (socially) unwanted behavior that needs to remain confidential, you can contact the following teams:
+### If you have a complaint, see misconduct or (socially) unwanted behavior that needs to remain confidential, you can contact the following teams:
 * The [Concerns & Complaints Point (CCP)](https://www.maastrichtuniversity.nl/concerns-complaints-point) for employees (including PhD students)
 * The [Complaints Service Point (CSP)](https://www.maastrichtuniversity.nl/support/during-your-studies/complaints-service-point/filing-complaint) or the [Social Safety Team (SST)](https://www.maastrichtuniversity.nl/social-safety-team-students) for students (bachelor and master students)
 
-# If you are struggling mentally:
+### If you are struggling mentally:
 * We all struggle with life at times, and studying or doing a PhD can be very stressful, together with other stuff it may just feel like 'too much' right now. Know that you are not alone. 
 * People in academia are quite prone to perfectionism, a fear of failure or a burnout can affect you without even knowing it. Here's a short [article](https://www.maastrichtuniversity.nl/news/growing-through-failure-insights-edlab%E2%80%99s-10th-student-meet) on an event that was organised on the fear of failure, where Maxime and two other students openly shared their experiences with it. 
 * If your symptoms are relatively mild, the university offers courses that may help you build skills to overcome such difficulties, they can be found on the [Staff Career Centre](https://software.memic.maastrichtuniversity.nl/staffcareercentre/Pages/Courses.aspx) for employees (including PhD's) or the [UM Career Services](https://www.aanmelder.nl/129264/wiki/723132/home?_gl=1*1c7y6h8*_ga*MTYzOTk2NDk2MS4xNjE2NDM2NTMy*_ga_VJNF5GS2RK*MTcwNjU0MTYxOS4xMDEuMS4xNzA2NTQyNDEzLjYwLjAuMA..) for other students
@@ -17,11 +17,11 @@ In case you are unhappy with your supervisor, you may opt to talk to him/her abo
 * Please contact your own general practitioner in case you need more support
 * If you need time off, 
 
-# If you are struggling physically:
+### If you are struggling physically:
 * Contact your general practitioner
 * Outside of office hours, you may contact the [MUMC GP](https://hapmaastricht.nl/en/call-first)
 
-# If your are struggling academically:
+### If your are struggling academically:
 
 
 
