@@ -1,3 +1,5 @@
+## Help and Support
+
 The university provides resources to support you in many different areas.
 
 First of all, you may approach your daily supervisor in case you are not feeling well (mentally or physically) or have some other sort of concern related to the supervision or the university. They are there for you, not only in your scientific career. We are all human after all. Opening up and talking about it may give some relief and if that is not enough, your supervisor may be able to help you find appropriate resources. 
@@ -24,13 +26,11 @@ In case you are unhappy with your supervisor, you may opt to talk to him/her abo
 ### If you are struggling physically:
 * Contact your general practitioner
 * Outside of office hours, you may contact the [MUMC GP](https://hapmaastricht.nl/en/call-first)
+* If you are a [UM sports](https://www.maastrichtuniversity.nl/support/sports) member, the university offers 1 free [physiotherapy consultation](https://www.maastrichtuniversity.nl/support/sports/facilities/physiotherapy)
 
 
 ### If you are struggling academically:
-* Courses!
+* Besides the resources on this wiki, check out the [Staff Career Centre](https://software.memic.maastrichtuniversity.nl/staffcareercentre/Pages/Courses.aspx) for employees (including PhD's) or the [UM Career Services](https://www.aanmelder.nl/129264/wiki/723132/home?_gl=1*1c7y6h8*_ga*MTYzOTk2NDk2MS4xNjE2NDM2NTMy*_ga_VJNF5GS2RK*MTcwNjU0MTYxOS4xMDEuMS4xNzA2NTQyNDEzLjYwLjAuMA..) for other students
 
 
-### If you are struggling with administration:
-* HR!
-
-Here's an overview page for support for students: https://www.maastrichtuniversity.nl/when-you-encounter-problems-we-offer-supportadvice 
+There is an [overview page](https://www.maastrichtuniversity.nl/when-you-encounter-problems-we-offer-supportadvice) for support and resources for other matters (like financials) as well for students, employees are advised to contact HR (Elisabeth for example).
