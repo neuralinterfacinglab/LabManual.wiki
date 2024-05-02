@@ -37,7 +37,7 @@ To standardize coding practices and improve readability, coding styleguides exis
 
 * [A brief introduction to PEP 8](https://realpython.com/python-pep8/)
 * [The complete styleguide](https://www.python.org/dev/peps/pep-0008/)
-* [A cheatsheet template](/software_and_services/PEP8_python_code_structure_template.md)
+* [A cheatsheet template](./PEP8_python_code_structure_template.md)
 
 There are also plugins called linters that check your code for adherence to the style guides. They dont always fit your needs, but can definitely help to learn writing cleaner code.
 
