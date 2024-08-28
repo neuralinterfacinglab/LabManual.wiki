@@ -13,6 +13,7 @@
 * [Contract matters](./contract_matters)
 * [Meetings](./meetings)
 * [Organizational structure](./organizational_structure)
+* [Server](./servers)
 * [Project Management](./project_management)
 * [Help and support](./help_and_support)
 
