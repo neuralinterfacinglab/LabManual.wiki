@@ -18,7 +18,7 @@ I want to use those cool GPUs, how do I do this:
 echo "export PATH=/usr/local/cuda/bin${PATH:+:${PATH}}" >> ~/.bashrc
 echo "export LD_LIBRARY_PATH=/usr/local/cuda-12.2/lib64\
                          ${LD_LIBRARY_PATH:+:${LD_LIBRARY_PATH}}" >> ~/.bashrc
-``
+```
 
 # To use freesurfer
 run:
