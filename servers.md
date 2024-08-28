@@ -1,8 +1,14 @@
 # Servers
 
-Currently, we have our GPU server
+Currently, we have one GPU server
 
 **FHMLFYSLNX001**
+
+## Connecting
+* Either simply via `ssh` using your normal UM credentials
+* Using Windows Remote Desktop Connection, which requires a seperate User and Password.
+
+## VS Code remote
 
 ## Getting data on the server
 Data for your projects should be stored in `/projects`
@@ -13,7 +19,8 @@ Copy data to the server with your favorite scp client (e.g. WinSCP)
 You need to install your own python environments, for example with `miniconda`
 
 ## To use CUDA:
-I want to use those cool GPUs, how do I do this:
+I want to use those cool GPUs, how do I do this?
+Run the following commands once:
 ```
 echo "export PATH=/usr/local/cuda/bin${PATH:+:${PATH}}" >> ~/.bashrc
 echo "export LD_LIBRARY_PATH=/usr/local/cuda-12.2/lib64\
@@ -21,7 +28,7 @@ echo "export LD_LIBRARY_PATH=/usr/local/cuda-12.2/lib64\
 ```
 
 # To use freesurfer
-run:
+Run the following commands once:
 ```
 echo "FREESURFER_HOME=/usr/local/freesurfer" >> ~/.bashrc
 echo 'source $FREESURFER_HOME/SetUpFreeSurfer.sh' >> ~/.bashrc
