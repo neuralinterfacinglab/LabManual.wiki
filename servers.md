@@ -33,3 +33,5 @@ Run the following commands once:
 echo "FREESURFER_HOME=/usr/local/freesurfer" >> ~/.bashrc
 echo 'source $FREESURFER_HOME/SetUpFreeSurfer.sh' >> ~/.bashrc
 ```
+
+The patient folder is set to `/project/imaging/subjects`
