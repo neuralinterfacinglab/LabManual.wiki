@@ -17,7 +17,9 @@ Copy data to the server with your favorite scp client (e.g. WinSCP)
 You need to install your own python environments, for example with `miniconda`
 
 ## VS Code remote
+[Install the Remote - SSH extension](vscode:extension/ms-vscode-remote.remote-ssh)
 
+Connect via SSH (bottom left corner) - Work on VSCode as normal
 
 ## To use CUDA:
 I want to use those cool GPUs, how do I do this?
