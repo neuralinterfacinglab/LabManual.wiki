@@ -5,18 +5,19 @@ Currently, we have one GPU server
 **FHMLFYSLNX001**
 
 ## Connecting
-* Either simply via `ssh` using your normal UM credentials
-* Using Windows Remote Desktop Connection, which requires a seperate User and Password.
-
-## VS Code remote
+* Simply connect via `ssh` using your normal UM credentials.
+* Using Windows `Remote Desktop Connection`, which requires a separate User and Password.
 
 ## Getting data on the server
-Data for your projects should be stored in `/projects`
+Data for your projects should be stored in `/projects`.
 An administrator (i.e. Christian) will create a folder for you.
 Copy data to the server with your favorite scp client (e.g. WinSCP)
 
 ## Using python on the server
 You need to install your own python environments, for example with `miniconda`
+
+## VS Code remote
+
 
 ## To use CUDA:
 I want to use those cool GPUs, how do I do this?
