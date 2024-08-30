@@ -6,7 +6,7 @@ Currently, we have one GPU server
 
 ## Connecting
 * Simply connect via `ssh` using your normal UM credentials.
-* Using Windows `Remote Desktop Connection`, which requires a separate User and Password.
+* `screen` allows you to start a session that you can reconnect to, should the connection be lost, or you want to shutdown your computer.
 
 ## Getting data on the server
 Data for your projects should be stored in `/projects`.
@@ -30,7 +30,7 @@ echo "export LD_LIBRARY_PATH=/usr/local/cuda-12.2/lib64\
                          ${LD_LIBRARY_PATH:+:${LD_LIBRARY_PATH}}" >> ~/.bashrc
 ```
 
-# Freesurfer
+## Freesurfer
 Run the following commands once:
 ```
 echo "FREESURFER_HOME=/usr/local/freesurfer" >> ~/.bashrc
@@ -38,3 +38,7 @@ echo 'source $FREESURFER_HOME/SetUpFreeSurfer.sh' >> ~/.bashrc
 ```
 
 The patient folder is set to `/project/imaging/subjects`
+
+## Graphical User Interface
+Wait! All of this is in consoles. I want a User Interface.
+* Using Windows `Remote Desktop Connection`, which requires a separate User and Password, you can log in and work remotely. Beware, this is a lot slower.
