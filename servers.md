@@ -21,7 +21,7 @@ You need to install your own python environments, for example with `miniconda`
 
 Connect via SSH (bottom left corner) - Work on VSCode as normal
 
-## To use CUDA:
+## CUDA:
 I want to use those cool GPUs, how do I do this?
 Run the following commands once:
 ```
@@ -30,7 +30,7 @@ echo "export LD_LIBRARY_PATH=/usr/local/cuda-12.2/lib64\
                          ${LD_LIBRARY_PATH:+:${LD_LIBRARY_PATH}}" >> ~/.bashrc
 ```
 
-# To use freesurfer
+# Freesurfer
 Run the following commands once:
 ```
 echo "FREESURFER_HOME=/usr/local/freesurfer" >> ~/.bashrc
