@@ -4,6 +4,12 @@ Currently, we have one GPU server
 
 **FHMLFYSLNX001**
 
+## Rules
+* Make sure to monitor ressource usage and be considerate
+* `htop` can be used to monitor CPU and RAM usage
+* `nvidia-smi -l 1` shows GPU usage
+* `du -hs ./*/` shows the size of all folders in our `/project` drive. Make sure clean up regularly.
+
 ## Connecting
 * Simply connect via `ssh` using your normal UM credentials.
 * `screen` allows you to start a session that you can reconnect to, should the connection be lost, or you want to shutdown your computer.
