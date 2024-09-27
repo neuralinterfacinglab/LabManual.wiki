@@ -2,10 +2,10 @@
 
 Currently, we have one GPU server
 
-**FHMLFYSLNX001**
+**FHMLFYSLNX001** living in UNS50 F1.150a
 
 ## Rules
-* Make sure to monitor ressource usage and be considerate
+* Make sure to monitor resource usage and be considerate
 * `htop` can be used to monitor CPU and RAM usage
 * `nvidia-smi -l 1` shows GPU usage
 * `du -hs ./*/` shows the size of all folders in our `/project` drive. Make sure clean up regularly.
