@@ -1,4 +1,6 @@
 # Meetings
+## Organizing a meeting
+If you need to book a room, you can do so for the MPR (our meeting room) via a calender <mpr1142a@maastrichtuniversity.nl>. For more rooms, check https://resourcebooker.maastrichtuniversity.nl/
 
 ## Group meetings
 This is our main and regular group meeting, usually at Friday 11:30. During these weekly meetings, we each present one slide on our progress and goals. Ideally, your slide sparks some discussion. We encourage you to use any kind of visuals. Are you running some analysis? Did you make a new plot? Or did something not work? Were you delayed? Anything on your mind may be added to your slide. If you have something bigger, there is time available at the end of the meeting for more comprehensive presentation.
