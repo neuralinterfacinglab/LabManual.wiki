@@ -12,6 +12,7 @@ Currently, we have one GPU server
 
 ## Connecting
 * Simply connect via `ssh` using your normal UM credentials. The server is running on 3389.
+* IP address is currently 137.120.59.251
 * `screen` allows you to start a session that you can reconnect to, should the connection be lost, or you want to shutdown your computer.
 
 ## Getting data on the server
