@@ -1,6 +1,6 @@
 # Servers
 
-Currently, we have one GPU server
+Currently, we have one GPU server with two nvidia 4080.
 
 **FHMLFYSLNX001** living in UNS50 F1.150a
 
