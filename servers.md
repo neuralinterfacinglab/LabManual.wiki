@@ -11,7 +11,9 @@ Currently, we have one GPU server with two nvidia 4080.
 * `du -hs ./*/` shows the size of all folders in our `/project` drive. Make sure clean up regularly.
 
 ## Connecting
-* Simply connect via `ssh` using your normal UM credentials. The server is running on 3389.
+* Simply connect via `ssh` using your normal UM credentials. The server is running on port 3389.
+* When connecting via VPN, just use the hostname **FHMLFYSLNX001**
+* From the UM network, use **fhmlfyslnx001.wired.unimaas.local**
 * IP address is currently 137.120.59.251
 * `screen` allows you to start a session that you can reconnect to, should the connection be lost, or you want to shutdown your computer.
 
