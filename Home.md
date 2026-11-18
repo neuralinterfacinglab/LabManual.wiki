@@ -39,6 +39,7 @@
 
 ## Academic
 
+* [Paper template](./template) - Find a paper template here
 * [Writing](./writing) - Writing is hard, here are some tips that might help
 * [Literature](./literature) - Literature is huge, here are some useful tools
 * [Academic life](./academic_life) - A reading list
